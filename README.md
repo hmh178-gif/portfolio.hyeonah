@@ -92,7 +92,6 @@ AX융합 데이터 분석·시각화 과정(300시간)을 수료한 뒤, 정산 
 | 정책브리핑 보도자료 대시보드 (실습) | 정책브리핑 보도자료를 수집해 부처별 현황을 시각화, CORS 제약을 Google Apps Script 웹앱 구조로 해결 | [Repo](https://github.com/hmh178-gif/policy-briefing-dashboard) |
 | 오늘 하루, 어디서 뭐 할까? (실습) | 주소와 날씨 정보를 활용한 활동·장소 추천 웹앱 | [Repo](https://github.com/hmh178-gif/daily-pick) · [데모](https://daily-pick-project.netlify.app/) |
 
-![Demo](./github_demo_8sec.gif)
 
 ---
 
